@@ -1,0 +1,11 @@
+CustomerID,Tenure,PreferredLoginDevice,CityTier,WarehouseToHome,PreferredPaymentMode,Gender,HourSpendOnApp,NumberOfDeviceRegistered,PreferedOrderCat,SatisfactionScore,MaritalStatus,NumberOfAddress,Complain,OrderAmountHikeFromlastYear,CouponUsed,OrderCount,DaySinceLastOrder,CashbackAmount,Churn,timestamp
+174493,11,Tablet,3,34,Cash on Delivery,Male,9.9,5,Laptop & Accessory,5,Married,7,0,20,4,13,11,66.45,1,2026-03-14 20:15:41
+120915,10,Tablet,3,8,Cash on Delivery,Male,2.2,3,Others,3,Divorced,1,1,26,0,14,24,193.21,0,2026-03-14 20:15:41
+525879,24,Computer,2,61,E wallet,Male,2.6,1,Mobile,2,Divorced,7,1,14,0,15,27,6.51,0,2026-03-14 20:15:41
+849639,48,Tablet,1,30,Credit Card,Male,3.4,6,Grocery,2,Married,11,1,27,6,5,13,100.24,0,2026-03-14 20:15:41
+271427,14,Computer,2,71,E wallet,Male,6.3,6,Fashion,5,Divorced,9,0,26,4,2,7,228.18,0,2026-03-14 20:15:41
+434963,7,Mobile Phone,1,34,Cash on Delivery,Male,7.9,1,Fashion,4,Married,6,1,19,10,18,5,340.43,0,2026-03-14 20:15:41
+575689,35,Computer,3,89,E wallet,Female,9.7,5,Others,2,Married,1,0,25,0,6,23,95.35,1,2026-03-14 20:15:41
+569331,20,Mobile Phone,1,74,Credit Card,Male,2.3,3,Fashion,4,Married,14,0,14,8,13,28,277.7,0,2026-03-14 20:15:41
+821911,38,Tablet,3,57,Cash on Delivery,Male,8.4,3,Laptop & Accessory,2,Divorced,7,1,27,0,20,24,310.84,0,2026-03-14 20:15:41
+244422,12,Tablet,2,56,UPI,Male,0.4,6,Laptop & Accessory,1,Divorced,2,1,29,5,6,25,214.42,0,2026-03-14 20:15:41

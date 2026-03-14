@@ -1,0 +1,11 @@
+CustomerID,Tenure,PreferredLoginDevice,CityTier,WarehouseToHome,PreferredPaymentMode,Gender,HourSpendOnApp,NumberOfDeviceRegistered,PreferedOrderCat,SatisfactionScore,MaritalStatus,NumberOfAddress,Complain,OrderAmountHikeFromlastYear,CouponUsed,OrderCount,DaySinceLastOrder,CashbackAmount,Churn,timestamp
+898367,1,Mobile Phone,2,100,Debit Card,Male,3.0,4,Fashion,4,Married,9,1,16,3,19,21,327.61,0,2026-03-14 20:08:39
+283726,15,Computer,2,89,Debit Card,Male,5.1,3,Grocery,4,Divorced,9,1,18,7,6,14,213.58,0,2026-03-14 20:08:39
+383619,2,Tablet,3,94,Cash on Delivery,Male,9.1,2,Laptop & Accessory,1,Married,2,1,12,1,9,9,36.96,1,2026-03-14 20:08:39
+570581,14,Mobile Phone,1,33,Cash on Delivery,Female,4.2,5,Fashion,5,Divorced,9,0,17,9,1,14,150.14,1,2026-03-14 20:08:39
+842439,36,Computer,1,74,Debit Card,Male,7.9,3,Grocery,3,Divorced,10,0,26,2,2,18,258.17,0,2026-03-14 20:08:39
+716144,7,Computer,1,83,Cash on Delivery,Male,7.8,2,Grocery,4,Single,2,0,10,6,8,0,165.91,0,2026-03-14 20:08:39
+300261,34,Computer,2,25,Debit Card,Male,7.6,6,Fashion,1,Married,3,1,18,3,4,8,136.4,1,2026-03-14 20:08:39
+697452,40,Mobile Phone,3,61,E wallet,Male,3.1,1,Grocery,2,Married,4,0,16,3,16,0,303.65,0,2026-03-14 20:08:39
+418224,41,Tablet,2,34,UPI,Male,9.2,1,Grocery,1,Divorced,6,1,12,3,7,17,346.34,0,2026-03-14 20:08:39
+324651,26,Computer,1,10,UPI,Female,9.3,1,Laptop & Accessory,5,Single,9,0,10,7,19,12,83.29,1,2026-03-14 20:08:39

@@ -1,0 +1,11 @@
+CustomerID,Tenure,PreferredLoginDevice,CityTier,WarehouseToHome,PreferredPaymentMode,Gender,HourSpendOnApp,NumberOfDeviceRegistered,PreferedOrderCat,SatisfactionScore,MaritalStatus,NumberOfAddress,Complain,OrderAmountHikeFromlastYear,CouponUsed,OrderCount,DaySinceLastOrder,CashbackAmount,Churn,timestamp
+594076,40,Mobile Phone,1,90,Cash on Delivery,Female,0.5,2,Grocery,4,Married,12,1,17,3,17,13,68.09,0,2026-03-14 20:28:13
+365622,13,Mobile Phone,2,77,Cash on Delivery,Female,9.8,5,Mobile,2,Divorced,5,0,23,2,19,24,118.05,0,2026-03-14 20:28:13
+952336,23,Computer,1,83,Debit Card,Female,2.0,5,Grocery,5,Single,7,1,23,10,2,13,25.43,0,2026-03-14 20:28:13
+170333,15,Mobile Phone,1,86,Debit Card,Male,1.7,2,Grocery,5,Divorced,3,0,11,5,15,12,289.05,1,2026-03-14 20:28:13
+662680,13,Mobile Phone,2,77,Cash on Delivery,Male,1.8,6,Fashion,2,Married,10,1,26,10,12,10,238.07,0,2026-03-14 20:28:13
+997753,19,Mobile Phone,2,55,Credit Card,Female,6.4,5,Mobile,5,Married,3,1,28,2,4,14,184.02,0,2026-03-14 20:28:13
+465308,14,Computer,3,59,Cash on Delivery,Female,2.8,3,Grocery,3,Married,1,0,12,4,10,8,26.65,0,2026-03-14 20:28:13
+872372,41,Mobile Phone,1,90,Credit Card,Male,0.3,1,Grocery,1,Married,7,1,21,10,12,4,31.61,0,2026-03-14 20:28:13
+391138,25,Computer,2,68,Cash on Delivery,Female,5.2,4,Fashion,3,Single,3,0,20,7,7,29,28.05,0,2026-03-14 20:28:13
+398209,26,Tablet,1,21,E wallet,Female,0.7,1,Mobile,4,Divorced,12,0,15,10,2,24,242.08,0,2026-03-14 20:28:13
