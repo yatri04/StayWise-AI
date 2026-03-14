@@ -41,11 +41,15 @@ RISK_HIGH     = 0.60
 RISK_MEDIUM   = 0.30
 N_CLUSTERS    = 4
 
-# ── OpenRouter ──────────────────────────────────────────────
+# ── OpenRouter (fallback LLM) ────────────────────────────────────────────────
 OPENROUTER_API_KEY  = os.getenv('OPENROUTER_API_KEY')
 OPENROUTER_BASE_URL = os.getenv('OPENROUTER_BASE_URL','https://openrouter.ai/api/v1')
-MODEL_NAME          = os.getenv('MODEL_NAME','mistralai/mistral-7b-instruct')
+MODEL_NAME          = os.getenv('MODEL_NAME','mistralai/mistral-small-3.1-24b-instruct:free')
 EMBED_MODEL         = os.getenv('EMBED_MODEL','sentence-transformers/all-MiniLM-L6-v2')
+
+# ── Ollama (primary LLM — local / cloud network) ─────────────────────────────
+OLLAMA_URL   = os.getenv('OLLAMA_URL',   'http://localhost:11434/api/generate')
+OLLAMA_MODEL = os.getenv('OLLAMA_MODEL', 'qwen2.5:7b-instruct-q4_k_m')
 
 # ── Dashboard ───────────────────────────────────────────────
 APP_TITLE   = 'StayWise — Churn Intelligence Platform'

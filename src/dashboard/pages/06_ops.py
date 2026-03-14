@@ -61,6 +61,7 @@ with col_table:
     else:
         display_df = high_risk.copy()
         if 'churn_probability' in display_df.columns:
+            display_df['churn_probability'] = pd.to_numeric(display_df['churn_probability'], errors='coerce')
             display_df['Risk %'] = (display_df['churn_probability'] * 100).round(1)
 
         def color_risk(val):
